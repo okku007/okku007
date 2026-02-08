@@ -1,4 +1,4 @@
-# Computer Science Student
+**Computer Science Student**
 
 Currently leaning towards **AI/ML**.
 
