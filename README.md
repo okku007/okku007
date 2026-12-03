@@ -7,8 +7,8 @@
 </p>
 
 <p align="center">
-  <a href="https://moksh.dev">moksh.dev</a> ·
-  <a href="https://www.linkedin.com/in/moksh-desai-981911211/">linkedin</a> ·
+  <a href="https://moksh.dev">moksh.dev</a> ·<br>
+  <a href="https://www.linkedin.com/in/moksh-desai-981911211/">linkedin</a> ·<br>
   <a href="mailto:contact@moksh.dev">contact@moksh.dev</a>
 </p>
 
@@ -16,18 +16,18 @@
 
 ### <img src="assets/icons/box.svg" width="20" height="20" align="top"> out in the world
 
-**[Lockside](https://lockside.moksh.dev)** · macOS
-13 widgets for your mac lock screen: now playing with a seek bar, synced lyrics, weather, stocks, calendar, system monitor, news.
-they show up when you lock and disappear when you unlock. arrange them over your actual wallpaper in Layout Studio.
+**[Lockside](https://lockside.moksh.dev)** · macOS<br>
+13 widgets for your mac lock screen: now playing with a seek bar, synced lyrics, weather, stocks, calendar, system monitor, news.<br>
+they show up when you lock and disappear when you unlock. arrange them over your actual wallpaper in Layout Studio.<br>
 beta out now · no analytics in the app.
 
-**[SplitStream](https://splitstream.moksh.dev)** · [live on Google Play](https://play.google.com/store/apps/details?id=dev.moksh.splitstream)
-formula 1 on your home screen: seven widgets for race countdowns, standings, driver stats, lap records and trivia.
+**[SplitStream](https://splitstream.moksh.dev)** · [live on Google Play](https://play.google.com/store/apps/details?id=dev.moksh.splitstream)<br>
+formula 1 on your home screen: seven widgets for race countdowns, standings, driver stats, lap records and trivia.<br>
 one Kotlin Multiplatform core, native Compose on Android, SwiftUI + WidgetKit on iOS.
 
 ### <img src="assets/icons/headphones.svg" width="20" height="20" align="top"> audio stuff
 
-**[Anchor](https://github.com/okku007/xm5-head-tracking-macos)**: head-tracked spatial audio for Sony WF-1000XM5 on a mac.
+**[Anchor](https://github.com/okku007/xm5-head-tracking-macos)**: head-tracked spatial audio for Sony WF-1000XM5 on a mac.<br>
 macOS never reads the buds' head tracking, so i reverse-engineered the undocumented HID interface (25 Hz over Bluetooth), then run system audio through measured HRTFs so the sound stays put when you turn your head.
 
 | | |
@@ -54,9 +54,9 @@ macOS never reads the buds' head tracking, so i reverse-engineered the undocumen
 
 ### <img src="assets/icons/terminal.svg" width="20" height="20" align="top"> what i reach for
 
-**apple** `Swift` `SwiftUI` `AppKit` `SwiftPM` `GRDB`
-**multiplatform** `Kotlin` `KMP` `Compose` `Glance` `WidgetKit` `SQLDelight` `Ktor`
-**audio** `Core Audio` `JUCE` `C++` `IOKit HID` `real-time DSP`
+**apple** `Swift` `SwiftUI` `AppKit` `SwiftPM` `GRDB`<br>
+**multiplatform** `Kotlin` `KMP` `Compose` `Glance` `WidgetKit` `SQLDelight` `Ktor`<br>
+**audio** `Core Audio` `JUCE` `C++` `IOKit HID` `real-time DSP`<br>
 **everything else** `Python` `TypeScript` `FastAPI` `Docker` `Nginx` `GitHub Actions`
 
 ### <img src="assets/icons/sparkle.svg" width="20" height="20" align="top"> bonus facts
