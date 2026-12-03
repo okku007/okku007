@@ -7,8 +7,8 @@
 </p>
 
 <p align="center">
-  <a href="https://moksh.dev">moksh.dev</a> ·<br>
-  <a href="https://www.linkedin.com/in/moksh-desai-981911211/">linkedin</a> ·<br>
+  <a href="https://moksh.dev">moksh.dev</a> ·
+  <a href="https://www.linkedin.com/in/moksh-desai-981911211/">linkedin</a> ·
   <a href="mailto:contact@moksh.dev">contact@moksh.dev</a>
 </p>
 
