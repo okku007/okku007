@@ -19,7 +19,6 @@
 **[Lockside](https://lockside.moksh.dev)** · macOS<br>
 13 widgets for your mac lock screen: now playing with a seek bar, synced lyrics, weather, stocks, calendar, system monitor, news.<br>
 they show up when you lock and disappear when you unlock. arrange them over your actual wallpaper in Layout Studio.<br>
-beta out now · no analytics in the app.
 
 **[SplitStream](https://splitstream.moksh.dev)** · [live on Google Play](https://play.google.com/store/apps/details?id=dev.moksh.splitstream)<br>
 formula 1 on your home screen: seven widgets for race countdowns, standings, driver stats, lap records and trivia.<br>
