@@ -64,6 +64,6 @@ macOS never reads the buds' head tracking, so i reverse-engineered the undocumen
 - i measure first and claim later. if a README of mine has a number in it, i ran the test
 - i care about headphones, DACs and F1 more than is healthy
 - B.Sc. CS at VNSGU, graduating 2027. shipping between classes
-- based in Valsad, India
+- based in India 🇮🇳
 
 <p align="center"><sub>always building something · say hi</sub></p>
